@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What`s for dinner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <nav class="navbar navbar-expand-lg navbar-light bg-white m-0 p-0">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <div class="d-flex justify-content-center align-items-center">
+              <div
+                class="d-flex align-items-center rounded-circle justify-content-center bg-danger"
+                style="width: 40px; height: 40px"
+              >
+                <i class="fa-solid fa-utensils text-white"></i>
+              </div>
+              <div class="">
+                <h1 class="fs-4 text-capitalize m-0 p-0">What`s for dinner</h1>
+                <span class="lead fs-6 m-0 p-0"
+                  >your daily meal inspiration</span
+                >
+              </div>
+            </div>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <i
+                  class="fa-solid fa-mobile-android fs-3 text-secondary me-2"
+                ></i>
+              </li>
+              <li class="nav-item">
+                <i
+                  class="fa-solid fa-clock-rotate-left fs-3 text-secondary me-2"
+                ></i>
+              </li>
+              <li class="nav-item">
+                <i class="fa-solid fa-gear fs-3 text-secondary me-2"></i>
+              </li>
+              <li class="nav-item">
+                <div class="" style="width: 30px; height: 30px">
+                  <img
+                    src="./images/avatar-2-CwUcGkzI.jpg"
+                    alt="avatar"
+                    class="w-100 border-2 rounded-circle"
+                  />
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <section class="hero" style="width: 90%; margin-left: 5%">
+        <div class="container">
+          <div class="d-flex gap-2">
+            <div class="col-md-6 position-relative">
+              <img class="w-100" src="./images/images (1).jpg" alt="meal" />
+              <div
+                class="px-3 rounded-5 bg-white d-flex position-absolute text-center align-items-center top-0 start-0"
+              >
+                <i class="fa-solid fa-star text-warning"></i>
+                <span id="rating">4.5</span>
+                <p id="reviews" class="pt-3">(324 reviews)</p>
+              </div>
+              <div
+                class="position-absolute bottom-0 start-0 w-100 p-3 bg-white bg-opacity-95 shadow rounded-top-4 border-top"
+              >
+                <div class="row text-center g-0">
+                  <!-- الوقت المستغرق للتحضير -->
+                  <div class="col-4 border-end border-light-subtle">
+                    <div class="d-flex flex-column align-items-center">
+                      <i class="fa-solid fa-clock text-danger mb-1 fs-5"></i>
+                      <span class="fw-bold text-dark fs-6" id="prepTime"
+                        >15 min</span
+                      >
+                      <small
+                        class="text-muted text-uppercase fw-medium"
+                        style="font-size: 0.7rem; letter-spacing: 0.5px"
+                        >Prep Time</small
+                      >
+                    </div>
+                  </div>
+
+                  <!-- وقت الطبخ -->
+                  <div class="col-4 border-end border-light-subtle">
+                    <div class="d-flex flex-column align-items-center">
+                      <i
+                        class="fa-solid fa-fire-burner text-warning mb-1 fs-5"
+                      ></i>
+                      <span class="fw-bold text-dark fs-6" id="cookTime"
+                        >40 min</span
+                      >
+                      <small
+                        class="text-muted text-uppercase fw-medium"
+                        style="font-size: 0.7rem; letter-spacing: 0.5px"
+                        >Cooking</small
+                      >
+                    </div>
+                  </div>
+
+                  <!-- عدد الحصص / الأفراد -->
+                  <div class="col-4">
+                    <div class="d-flex flex-column align-items-center">
+                      <i class="fa-solid fa-users text-primary mb-1 fs-5"></i>
+                      <span class="fw-bold text-dark fs-6" id="servings"
+                        >23</span
+                      >
+                      <small
+                        class="text-muted text-uppercase fw-medium"
+                        style="font-size: 0.7rem; letter-spacing: 0.5px"
+                        >Servings</small
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex">
+                <span
+                  id="difficulty"
+                  class="bg-success-subtle text-success p-1 m-3 rounded-3"
+                  >Easy</span
+                >
+                <span
+                  id="country"
+                  class="bg-secondary-subtle text-secondary p-1 m-3 rounded-3"
+                  >Asian</span
+                >
+              </div>
+              <div class="d-flex justify-content-between">
+                <!-- المعرّف id="name" هنا مخصص فقط لعنوان الوجبة الرئيسي -->
+                <h2 id="name">chicken stir-Fry</h2>
+                <div class="">
+                  <i
+                    class="fa-solid fa-bookmark bg-danger-subtle text-danger fs-4 p-2"
+                  ></i>
+                  <i
+                    class="fa-solid fa-share-nodes bg-danger-subtle text-danger fs-4 p-2"
+                  ></i>
+                </div>
+              </div>
+
+              <!-- ⚠️ كود التنبيه الجديد (مخفي افتراضياً بكلاس d-none) -->
+              <div
+                id="timeWarning"
+                class="alert alert-warning d-none align-items-center rounded-3 my-2 py-2"
+                role="alert"
+              >
+                <i class="fa-solid fa-triangle-exclamation me-2 fs-5"></i>
+                <div class="fw-medium small">
+                  تنبيه: هذه الوجبة تستغرق وقتاً طويلاً للإعداد والطهي! (أكثر من
+                  40 دقيقة).
+                </div>
+              </div>
+
+              <p id="description">
+                Quick and healthy stir-fry with colorful vegetables
+              </p>
+              <p id="description">
+                Quick and healthy stir-fry with colorful vegetables
+              </p>
+
+              <div class="">
+                <ul
+                  class="nav nav-tabs justify-content-center"
+                  id="myTab"
+                  role="tablist"
+                >
+                  <li class="nav-item" role="presentation">
+                    <!-- إصلاح 2: إضافة الكلاس active وتعديل الأزرار لتفعيل تبويب المكونات افتراضياً ليطابق المحتوى النشط بالأسفل -->
+                    <button
+                      class="nav-link active"
+                      id="ingredients-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#ingredients-pane"
+                      type="button"
+                      role="tab"
+                      aria-controls="ingredients-pane"
+                      aria-selected="true"
+                    >
+                      ingredients
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="instruction-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#instruction"
+                      type="button"
+                      role="tab"
+                      aria-controls="instruction"
+                      aria-selected="false"
+                    >
+                      instruction
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button
+                      class="nav-link"
+                      id="nutrition-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#nutrition"
+                      type="button"
+                      role="tab"
+                      aria-controls="nutrition"
+                      aria-selected="false"
+                    >
+                      nutrition
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <!-- إصلاح 3: إزالة الكلاس active وجعل aria-selected="false" لأن المكونات هي التبويب النشط الآن -->
+                    <button
+                      class="nav-link"
+                      id="Chef-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#Chef"
+                      type="button"
+                      role="tab"
+                      aria-controls="Chef"
+                      aria-selected="false"
+                    >
+                      Chef
+                    </button>
+                  </li>
+                </ul>
+                <div class="tab-content" id="myTabContent">
+                  <!-- إصلاح 4: تغيير معرف اللوحة إلى id="ingredients-pane" لمنع تكرار المعرّف مع قائمة الـ <ol> بالداخل وضمان حقن العناصر بسلاسة -->
+                  <div
+                    class="tab-pane fade show active"
+                    id="ingredients-pane"
+                    role="tabpanel"
+                    aria-labelledby="ingredients-tab"
+                  >
+                    <ol id="ingredients" class="">
+                      <li>d'kzfgm:DZML</li>
+                      <li>;xokvpopdsjkfgpok</li>
+                      <li>sdmvpodsjfgpoj</li>
+                      <li>sojfseijgosijflkmlsmmf</li>
+                      <li>ep aorjdsg;</li>
+                      <li>OEJD;ZR\fn</li>
+                    </ol>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="instruction"
+                    role="tabpanel"
+                    aria-labelledby="instruction-tab"
+                  >
+                    <ol id="instructions" class="">
+                      <li>d'kzfgm:DZML</li>
+                      <li>;xokvpopdsjkfgpok</li>
+                      <li>sdmvpodsjfgpoj</li>
+                      <li>sojfseijgosijflkmlsmmf</li>
+                      <li>ep aorjdsg;</li>
+                      <li>OEJD;ZR\fn</li>
+                    </ol>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="nutrition"
+                    role="tabpanel"
+                    aria-labelledby="nutrition-tab"
+                  >
+                    <!-- شبكة مرنة متجاوبة: تعرض كارتين في الشاشات الصغيرة و 4 كروت في الشاشات الكبيرة -->
+                    <div class="row g-3 pt-4">
+                      <!-- كارت السعرات الحرارية (Calories) -->
+                      <div class="col-6 col-md-3">
+                        <div
+                          class="card h-100 border-0 shadow-sm rounded-4 p-3 text-center bg-danger-subtle bg-opacity-25"
+                        >
+                          <div
+                            class="d-flex justify-content-center align-items-center rounded-circle bg-danger text-white mx-auto mb-2 shadow-sm"
+                            style="width: 45px; height: 45px"
+                          >
+                            <i class="fa-solid fa-fire-flame-curved fs-5"></i>
+                          </div>
+                          <div
+                            id="calories"
+                            class="fw-bold text-dark small text-uppercase"
+                          >
+                            Calories: --
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- كارت البروتين (Protein) -->
+                      <div class="col-6 col-md-3">
+                        <div
+                          class="card h-100 border-0 shadow-sm rounded-4 p-3 text-center bg-success-subtle bg-opacity-25"
+                        >
+                          <div
+                            class="d-flex justify-content-center align-items-center rounded-circle bg-success text-white mx-auto mb-2 shadow-sm"
+                            style="width: 45px; height: 45px"
+                          >
+                            <i class="fa-solid fa-dumbbell fs-5"></i>
+                          </div>
+                          <div
+                            id="protein"
+                            class="fw-bold text-dark small text-uppercase"
+                          >
+                            Protein: --
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- كارت الكربوهيدرات (Carbs) -->
+                      <div class="col-6 col-md-3">
+                        <div
+                          class="card h-100 border-0 shadow-sm rounded-4 p-3 text-center bg-warning-subtle bg-opacity-25"
+                        >
+                          <div
+                            class="d-flex justify-content-center align-items-center rounded-circle bg-warning text-dark mx-auto mb-2 shadow-sm"
+                            style="width: 45px; height: 45px"
+                          >
+                            <i class="fa-solid fa-wheat-awn fs-5"></i>
+                          </div>
+                          <div
+                            id="carbs"
+                            class="fw-bold text-dark small text-uppercase"
+                          >
+                            Carbs: --
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- كارت الدهون (Fat) -->
+                      <div class="col-6 col-md-3">
+                        <div
+                          class="card h-100 border-0 shadow-sm rounded-4 p-3 text-center bg-info-subtle bg-opacity-25"
+                        >
+                          <div
+                            class="d-flex justify-content-center align-items-center rounded-circle bg-info text-dark mx-auto mb-2 shadow-sm"
+                            style="width: 45px; height: 45px"
+                          >
+                            <i class="fa-solid fa-droplet fs-5"></i>
+                          </div>
+                          <div
+                            id="fat"
+                            class="fw-bold text-dark small text-uppercase"
+                          >
+                            Fat: --
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="Chef"
+                    role="tabpanel"
+                    aria-labelledby="Chef-tab"
+                  >
+                    <!-- شبكة بطاقات الطاهي المتطورة -->
+                    <div class="row g-3 pt-4">
+                      <!-- كارت اسم الطاهي -->
+                      <div class="col-12 col-md-4">
+                        <div
+                          class="card h-100 border-0 shadow-sm rounded-4 p-3 text-center bg-secondary-subtle bg-opacity-25"
+                        >
+                          <div
+                            class="d-flex justify-content-center align-items-center rounded-circle bg-secondary text-white mx-auto mb-2 shadow-sm"
+                            style="width: 45px; height: 45px"
+                          >
+                            <i class="fa-solid fa-user-ninja fs-5"></i>
+                          </div>
+                          <!-- الـ JS سيقوم بكتابة "Name: Chef..." هنا تلقائياً -->
+                          <div
+                            id="chef-name"
+                            class="fw-bold text-dark text-capitalize"
+                          >
+                            Name: --
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- كارت الخبرة والسنوات -->
+                      <div class="col-12 col-md-4">
+                        <div
+                          class="card h-100 border-0 shadow-sm rounded-4 p-3 text-center bg-dark-subtle bg-opacity-25"
+                        >
+                          <div
+                            class="d-flex justify-content-center align-items-center rounded-circle bg-dark text-white mx-auto mb-2 shadow-sm"
+                            style="width: 45px; height: 45px"
+                          >
+                            <i class="fa-solid fa-business-time fs-5"></i>
+                          </div>
+                          <!-- الـ JS سيقوم بكتابة "Experience: ..." هنا تلقائياً -->
+                          <div
+                            id="experience"
+                            class="fw-bold text-dark text-capitalize"
+                          >
+                            Experience: --
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- كارت التخصص المطبخي -->
+                      <div class="col-12 col-md-4">
+                        <div
+                          class="card h-100 border-0 shadow-sm rounded-4 p-3 text-center bg-primary-subtle bg-opacity-25"
+                        >
+                          <div
+                            class="d-flex justify-content-center align-items-center rounded-circle bg-primary text-white mx-auto mb-2 shadow-sm"
+                            style="width: 45px; height: 45px"
+                          >
+                            <i class="fa-solid fa-utensils fs-5"></i>
+                          </div>
+                          <!-- الـ JS سيقوم بكتابة "Specialty: ..." هنا تلقائياً -->
+                          <div
+                            id="specialty"
+                            class="fw-bold text-dark text-capitalize"
+                          >
+                            Specialty: --
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="p-2 text-capitalize text-center">
+            <button id="diner" type="button" class="btn btn-success">
+              another diner
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
